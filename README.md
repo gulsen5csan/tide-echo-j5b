@@ -9,3 +9,7 @@ Keep changes small. Notes stay in this README.
 Defaults live in `config.json` when that file exists.
 
 Updated 30.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
